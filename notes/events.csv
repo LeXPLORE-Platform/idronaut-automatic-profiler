@@ -220,3 +220,4 @@ start;stop;parameter;depth;comments
 20260415 16:14:08;20260415 16:14:08;pH,Turb;0-59.841;Most profiles looks wrong
 20221124 13:40:47;20221202 13:40:47;OPTO%;0-100;incoherent profile for oxygen saturation
 20200101 14:09:47;20221231 14:09:47;PAR;0-100;incoherent PAR attenuation
+20200719 22:11:00;20200720 22:11:00;Chl;0-100;outliers
