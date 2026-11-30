@@ -146,3 +146,4 @@ start;stop;parameter;depth;comments
 20240526 04:56:59;20240526 04:56:59;Cond,Cond20,Sal;9.663-20.091;strange signal in this section
 20240526 06:56:04;20240526 06:56:04;Cond,Cond20,Sal;41.885-80.027;Peaks in this sections
 20240526 08:57:09;20240526 08:57:09;Cond,Cond20,Sal;-0.277-100.777;entire profile strange
+20240520 08:57:12;20240520 08:57:12;Cond,Cond20,Sal;1.742-102.525;whole profile seems strange
