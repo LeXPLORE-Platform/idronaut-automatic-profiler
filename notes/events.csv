@@ -218,3 +218,4 @@ start;stop;parameter;depth;comments
 20260405 08:23:15;20260405 08:23:15;pH;-1.596-61.54;The entire profile looks wrong compared to previous and next profiles
 20260416 02:09:29;20260416 02:09:29;pH;-2.668-42.561;The whole profile looks wrong
 20260415 16:14:08;20260415 16:14:08;pH,Turb;0-59.841;Most profiles looks wrong
+20221124 13:40:47;20221202 13:40:47;OPTO%;0-100;incoherent profile for oxygen saturation
