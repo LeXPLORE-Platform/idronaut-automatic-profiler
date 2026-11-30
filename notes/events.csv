@@ -90,3 +90,4 @@ start;stop;parameter;depth;comments
 20231106 08:24:50;20231106 08:24:50;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.256-21.287;profile only to 20 m
 20240707 22:37:49;20240707 22:37:49;Cond,Cond20,Sal;-1.197-100.788;strange entire profile
 20240704 16:38:11;20240704 16:38:11;Cond,Cond20,Sal;19.901-32.096;strange peak
+20240704 14:37:22;20240704 14:37:22;Cond,Cond20,Sal;-1.45-100.878;Entire profile is strane
