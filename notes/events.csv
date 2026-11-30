@@ -21,3 +21,4 @@ start;stop;parameter;depth;comments
 20230131 01:44:14;20230131 01:44:14;Temp;0.318-67.141;incoherent temperature profile compare to before and after
 20230131 17:44:15;20230131 17:44:15;Temp;-0.501-10.379;Incoherent profile
 20230131 21:44:16;20230131 21:44:16;Temp;0.107-66.22;Incoherent profile
+20230201 23:44:16;20230201 23:44:16;Temp;-1.332-9.102;strange low values at surface
