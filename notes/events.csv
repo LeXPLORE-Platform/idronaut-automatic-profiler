@@ -198,3 +198,4 @@ start;stop;parameter;depth;comments
 20240514 00:57:21;20240514 00:57:21;Cond,Cond20,Sal;-2.229-100.787;Entire profile has too high values
 20240513 22:57:15;20240513 22:57:15;Cond,Cond20,Sal;58.379-94.942;Outlier in the lower part of the profile
 20240513 14:57:02;20240513 14:57:02;Cond,Cond20,Sal;60.285-72.426;High values at depht
+20240410 12:57:16;20240410 12:57:16;Cond,Cond20,Sal;-2.387-98.632;Entire profile has too high values
