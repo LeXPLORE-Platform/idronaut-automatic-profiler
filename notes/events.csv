@@ -200,3 +200,4 @@ start;stop;parameter;depth;comments
 20240513 14:57:02;20240513 14:57:02;Cond,Cond20,Sal;60.285-72.426;High values at depht
 20240410 12:57:16;20240410 12:57:16;Cond,Cond20,Sal;-2.387-98.632;Entire profile has too high values
 20250203 14:36:31;20250203 14:36:31;Cond,Cond20,Sal;42.141-43.112;Extreme value
+20250214 02:35:08;20250214 02:35:08;Cond,Cond20,Sal;28.752-30.498;extreme high value
