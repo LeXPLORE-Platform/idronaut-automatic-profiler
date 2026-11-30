@@ -171,3 +171,4 @@ start;stop;parameter;depth;comments
 20241214 06:57:08;20241214 06:57:08;Cond,Cond20,Sal;22.303-33.135;huge peaks
 20240908 20:56:46;20240908 20:56:46;Cond,Cond20,Sal;13.262-50.077;strange signal
 20240908 18:55:50;20240908 18:55:50;Cond,Cond20,Sal;64.07-95.732;strange signal at the bottom
+20240908 16:56:00;20240908 16:56:00;Cond,Cond20,Sal;0-100.778;Entire profile looks wrong
