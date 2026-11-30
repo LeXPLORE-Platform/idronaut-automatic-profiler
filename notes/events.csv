@@ -52,3 +52,4 @@ start;stop;parameter;depth;comments
 20230618 20:50:35;20230618 20:50:35;Cond,Cond20,Sal;-2.646-78.357;Entire profile is strange
 20230619 00:50:40;20230619 00:50:40;Cond,Cond20,Sal;38.479-39.752;unusual high peak
 20230619 14:50:50;20230619 14:50:50;Cond,Cond20,Sal;-3.582-78.353;Entire profile looks strange
+20230619 16:50:36;20230619 16:50:36;Cond,Cond20,Sal;58.056-78.36;jump at the bottom
