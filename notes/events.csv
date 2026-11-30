@@ -71,3 +71,4 @@ start;stop;parameter;depth;comments
 20231204 16:52:34;20231204 16:52:34;Cond,Cond20,Sal;25.53-49.165;strange peak in mid-profile
 20230705 16:36:00;20230705 16:36:00;Cond,Cond20,Sal;48.506-74.65;Unusual jump at the bottom
 20230705 18:35:57;20230705 18:35:57;Cond,Cond20,Sal;47.576-73.527;Jump at the bottom
+20230705 20:36:00;20230705 20:36:00;Cond,Cond20,Sal;-2.366-78.356;Entire profile look strange
