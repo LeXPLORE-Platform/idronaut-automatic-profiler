@@ -62,3 +62,4 @@ start;stop;parameter;depth;comments
 20230702 12:50:50;20230702 12:50:50;Cond,Cond20,Sal;22.225-25.456;unusual peak
 20230702 14:50:53;20230702 14:50:53;Cond,Cond20,Sal;-1.244-78.354;strange profile
 20230703 02:36:01;20230703 02:36:01;Cond,Cond20,Sal;46.705-49.915;unusal low values
+20230703 04:36:01;20230703 04:36:01;Cond,Cond20,Sal;1.504-12.924;Usual profle near surface
