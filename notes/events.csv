@@ -224,3 +224,4 @@ start;stop;parameter;depth;comments
 20220621 14:56:04;20220803 22:23:36;Chl;1.627-61.927;The Trilux was not working and data should be NaN instead of 0
 20250614 16:08:46;20250614 19:21:52;Cond;1.412-90;Values are too high
 20250620 03:18:00;20250620 08:36:06;Cond,Cond20,Sal;1.412-109;Strange profile
+20260414 07:31:38;20260414 15:15:11;pH;;pH values seem off
