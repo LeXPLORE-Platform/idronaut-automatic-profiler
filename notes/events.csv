@@ -177,3 +177,4 @@ start;stop;parameter;depth;comments
 20240228 00:46:04;20240228 00:46:04;Cond,Cond20,Sal;0.117-59.836;Entire profile is strange
 20240227 20:45:35;20240227 20:45:35;Cond,Cond20,Sal;-4.012-56.882;Entire profile looks stranges
 20240227 18:45:53;20240227 18:45:53;Cond;35.725-58.479;outlier at the bottom
+20240228 00:46:04;20240228 00:46:04;Cond,Cond20,Sal;-4.093-60.076;Entire profile looks strange
