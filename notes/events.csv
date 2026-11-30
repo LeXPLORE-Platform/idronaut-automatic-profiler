@@ -195,3 +195,4 @@ start;stop;parameter;depth;comments
 20240514 16:57:09;20240514 16:57:09;Cond,Cond20,Sal;67.39-94.983;too high value at the bottom
 20240514 04:56:57;20240514 04:56:57;Cond,Cond20,Sal;71.585-74.887;Huge peaks
 20240514 04:56:57;20240514 04:56:57;Cond,Cond20,Sal;81.492-84.794;too high value
+20240514 00:57:21;20240514 00:57:21;Cond,Cond20,Sal;-2.229-100.787;Entire profile has too high values
