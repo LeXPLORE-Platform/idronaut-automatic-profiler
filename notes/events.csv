@@ -57,3 +57,4 @@ start;stop;parameter;depth;comments
 20230620 18:50:49;20230620 18:50:49;Cond,Cond20,Sal;-0.039-78.418;Profile has incoherences in many place
 20230629 18:50:45;20230629 18:50:45;Cond,Cond20,Sal;0.333-78.364;Many unusual features in the profile
 20230702 06:50:53;20230702 06:50:53;Cond,Cond20,Sal;-0.188-10.779;unusal values compared to before and after
+20230702 08:50:53;20230702 08:50:53;Cond,Cond20,Sal;-1.482-78.358;Entire profile is strange
