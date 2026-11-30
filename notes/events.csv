@@ -212,3 +212,4 @@ start;stop;parameter;depth;comments
 20250301 02:28:44;20250301 02:28:44;Cond,Cond20,Sal;62.323-69.988;Outliers at depht
 20250609 20:30:47;20250609 20:30:47;Cond,Cond20,Sal;62.908-64.654;Very high conductivity in two points
 20260224 04:32:58;20260224 04:32:58;Cond,Cond20,Sal;31.005-52.345;Many outlier in the middle of the profile
+20260223 00:33:00;20260223 00:33:00;Cond,Cond20,Sal;79.778-82.583;Extreme conductivity in one pint
