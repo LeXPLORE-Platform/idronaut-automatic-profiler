@@ -81,3 +81,4 @@ start;stop;parameter;depth;comments
 20230821 16:38:40;20230821 16:38:40;Cond,Cond20,Sal;-4.72-100.92;Entire profile looks strange
 20230821 18:38:31;20230821 18:38:31;Cond,Cond20,Sal;58-66;unusual peaks
 20230826 18:32:40;20230826 18:32:40;Cond,Cond20,Sal;5.985-99.713;strange profile, much lower values that before and after
+20230903 16:38:27;20230903 16:38:27;Cond,Cond20,Sal;-1.591-100.79;Entire profile is unusual
