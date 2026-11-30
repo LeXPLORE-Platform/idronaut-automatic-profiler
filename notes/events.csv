@@ -26,3 +26,4 @@ start;stop;parameter;depth;comments
 20230209 05:55:39;20230315 05:55:39;Cond,Cond20,Sal;0.288-100.929;entire profile is strange
 20230420 21:55:32;20230420 21:55:32;Cond,Cond20,Sal;-3.019-93.027;Entire profile is strange
 20230421 01:55:25;20230421 01:55:25;Cond,Cond20,Sal;-1.448-95.172;Entire profile is strange
+20200707 21:07:35;20200707 21:07:35;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.426-23.258;Too short profile, only until 20 m
