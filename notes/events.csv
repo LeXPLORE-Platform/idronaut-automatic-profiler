@@ -226,3 +226,4 @@ start;stop;parameter;depth;comments
 20250620 03:18:00;20250620 08:36:06;Cond,Cond20,Sal;1.412-109;Strange profile
 20260414 07:31:38;20260414 15:15:11;pH;;pH values seem off
 20260101 03:01:15;20260424 02:01:15;Turb;0-100;profiles with many spikes and too dump compared to CTD turbidity
+20200704 07:18:50;20200704 07:18:50;Chl;-4.136-4.092;low values
