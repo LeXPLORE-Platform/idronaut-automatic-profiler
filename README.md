@@ -106,6 +106,13 @@ The data can be found in the folder `data`. The data is structured as follows:
 - **Level 1**: Data is converted to NetCDF and quality assurance is applied. Quality flag "1" indicates that the data point didn't pass the quality checks and further investigation is needed, quality flag "0" indicates that the data has passed the quality assurance check. Do not forget to apply the quality check mask when analysing the data.
 - **Level 2**: Profiles are resampled to a fix grid and combined to form a 2D grid of depth and time.
 
+Salinity (`Sal`, g/kg) is always computed from the conductivity at 20 °C, never taken from the probe:
+`Sal = 0.90e-3 * Cond20` with `Cond20` in µS/cm (Wüest et al., 1996, assuming only calcium carbonates, as for Lake Ägeri).
+Density (`Dens`) follows from temperature and salinity (Chen & Millero, 1986, `pylake.water_density`). Deployment 1 has
+no `Cond20` output; there it is computed with the linear temperature compensation of the probe,
+`Cond20 = Cond / (1 + 0.0218 * (Temp - 20))` (the coefficient fitted to the `Cond20` output of deployments 2-4).
+Flags on `Cond20` or `Temp` (QA or events) also remove `Sal` and `Dens` in Level 2.
+
 ## Quality assurance
 
 Quality checks include but are not limited to range validation, data type checking and flagging missing data.
