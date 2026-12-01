@@ -18,9 +18,11 @@ def parse_time(values):
     return list((time - pd.Timestamp("1970-01-01", tz="UTC")) / pd.Timedelta(seconds=1))
 
 
-# Linear temperature compensation of the Idronaut probe: Cond20 = Cond / (1 + COND20_ALPHA * (Temp - 20)). Fitted to the
-# Cond20 output of deployments 2-4 (2023-2026, the same value in all profiles); used for deployment 1, which has no Cond20.
-COND20_ALPHA = 0.0218
+# Temperature compensation of the Idronaut probe: Cond / Cond20 = 1 + a1 * (Temp - 20) + a2 * (Temp - 20)**2. Fitted to the
+# Cond and Cond20 output of deployments 2-4 (2023-2026, ~10^5 samples between 5 and 25 degC, rms residual 0.02 %); a linear
+# compensation (0.0218 per degC) deviates up to 0.5 % at 5 and 25 degC. Used for deployment 1, which has no Cond20 output.
+COND20_A1 = 0.02289
+COND20_A2 = 8.71e-5
 # Salinity [g/kg] per conductivity at 20 degC [mS/cm], according to Wüest et al. (1996) with only calcium carbonates
 # (0.90e-3 g/kg per uS/cm, as for Lake Ägeri)
 COND20_TO_SAL = 0.90
@@ -159,7 +161,8 @@ class IdronautD1(Idronaut):
                 self.log.warning("Dropping {} rows with duplicate timestamps.".format(int(duplicates.sum())), indent=2)
                 df = df[~duplicates]
             # No Cond20 output in this deployment: compute it with the temperature compensation of the probe
-            df["Cond20"] = df["Cond"] / (1 + COND20_ALPHA * (df["Temp"] - 20))
+            dT = df["Temp"] - 20
+            df["Cond20"] = df["Cond"] / (1 + COND20_A1 * dT + COND20_A2 * dT ** 2)
             empty = np.empty((len(df)))
             empty[:] = np.nan
             for variable in self.variables:
