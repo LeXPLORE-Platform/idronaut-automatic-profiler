@@ -116,7 +116,11 @@ The data can be found in the folder `data`. The data is structured as follows:
   Both are therefore consistent (the formula reproduces the probe output of deployments 2-4 within the output rounding).
 - `Sal`: salinity (g/kg), always computed from `Cond20`, never taken from the probe (deployment 1 also wrote its own
   salinity, which is not used): `Sal = 0.90e-3 * Cond20` with `Cond20` in µS/cm (Wüest et al., 1996, assuming only
-  calcium carbonates, as for Lake Ägeri).
+  calcium carbonates, as for Lake Ägeri). This gives about 0.25 g/kg in Lake Geneva. Because of the considerable
+  calcium sulphate content of Lake Geneva (from the Rhône), the dissolved solids per conductivity are somewhat lower
+  (about 0.85e-3 with typical major ion concentrations), so the salinity is probably overestimated by about 5 %
+  (~0.01 g/kg). The effect on density is ~0.01 kg/m3 and negligible for stability, mixing and thermocline depth; the
+  factor of Lake Ägeri is kept for consistency.
 - `Dens`: density (kg/m3) from `Temp` and `Sal` (Chen & Millero, 1986, `pylake.water_density`).
 
 `Sal` and `Dens` are computed in Level 1 and again in Level 2 after masking: flags on `Cond20` or `Temp` (QA or events)
