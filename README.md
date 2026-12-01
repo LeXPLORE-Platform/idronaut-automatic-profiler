@@ -109,9 +109,8 @@ The data can be found in the folder `data`. The data is structured as follows:
 Salinity (`Sal`, g/kg) is always computed from the conductivity at 20 °C, never taken from the probe:
 `Sal = 0.90e-3 * Cond20` with `Cond20` in µS/cm (Wüest et al., 1996, assuming only calcium carbonates, as for Lake Ägeri).
 Density (`Dens`) follows from temperature and salinity (Chen & Millero, 1986, `pylake.water_density`). Deployment 1 has
-no `Cond20` output; there it is computed with the temperature compensation of the probe,
-`Cond20 = Cond / (1 + 0.02289 * (Temp - 20) + 8.71e-5 * (Temp - 20)^2)` (fitted to the `Cond` and `Cond20` output of
-deployments 2-4, rms deviation 0.02 %).
+no `Cond20` output; there it is computed with the same formula as the probe (Ambühl formula, Idronaut manual 1.16.3),
+`Cond20 = Cond * (1.721183 - 0.05413696 * T + 0.0011484224 * T^2 - 0.00001226563 * T^3)`.
 Flags on `Cond20` or `Temp` (QA or events) also remove `Sal` and `Dens` in Level 2.
 
 ## Quality assurance
