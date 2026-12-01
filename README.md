@@ -106,12 +106,22 @@ The data can be found in the folder `data`. The data is structured as follows:
 - **Level 1**: Data is converted to NetCDF and quality assurance is applied. Quality flag "1" indicates that the data point didn't pass the quality checks and further investigation is needed, quality flag "0" indicates that the data has passed the quality assurance check. Do not forget to apply the quality check mask when analysing the data.
 - **Level 2**: Profiles are resampled to a fix grid and combined to form a 2D grid of depth and time.
 
-Salinity (`Sal`, g/kg) is always computed from the conductivity at 20 °C, never taken from the probe:
-`Sal = 0.90e-3 * Cond20` with `Cond20` in µS/cm (Wüest et al., 1996, assuming only calcium carbonates, as for Lake Ägeri).
-Density (`Dens`) follows from temperature and salinity (Chen & Millero, 1986, `pylake.water_density`). Deployment 1 has
-no `Cond20` output; there it is computed with the same formula as the probe (Ambühl formula, Idronaut manual 1.16.3),
-`Cond20 = Cond * (1.721183 - 0.05413696 * T + 0.0011484224 * T^2 - 0.00001226563 * T^3)`.
-Flags on `Cond20` or `Temp` (QA or events) also remove `Sal` and `Dens` in Level 2.
+### Conductivity, salinity and density
+
+- `Cond`: conductivity at the in-situ temperature, as measured by the probe (mS/cm).
+- `Cond20`: conductivity compensated to 20 °C (mS/cm). Deployments 2-4 (from January 2023): output of the probe.
+  Deployment 1 (June 2020 - March 2023): the probe has no `Cond20` output, so it is computed from `Cond` and `Temp`
+  with the same formula as the probe (Ambühl formula, Idronaut manual 1.16.3):
+  `Cond20 = Cond * (1.721183 - 0.05413696 * T + 0.0011484224 * T^2 - 0.00001226563 * T^3)`.
+  Both are therefore consistent (the formula reproduces the probe output of deployments 2-4 within the output rounding).
+- `Sal`: salinity (g/kg), always computed from `Cond20`, never taken from the probe (deployment 1 also wrote its own
+  salinity, which is not used): `Sal = 0.90e-3 * Cond20` with `Cond20` in µS/cm (Wüest et al., 1996, assuming only
+  calcium carbonates, as for Lake Ägeri).
+- `Dens`: density (kg/m3) from `Temp` and `Sal` (Chen & Millero, 1986, `pylake.water_density`).
+
+`Sal` and `Dens` are computed in Level 1 and again in Level 2 after masking: flags on `Cond20` or `Temp` (QA or events)
+also remove `Sal` and `Dens` in Level 2, and flags on `Sal` itself are kept. Note that a flag on `Cond` does not remove
+`Cond20` (flag both).
 
 ## Quality assurance
 
