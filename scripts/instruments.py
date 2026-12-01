@@ -17,6 +17,18 @@ def parse_time(values):
     time = pd.to_datetime(values, format='%d/%m/%Y %H:%M:%S.%f', utc=True)
     return list((time - pd.Timestamp("1970-01-01", tz="UTC")) / pd.Timedelta(seconds=1))
 
+
+def cond20_ambuehl(cond, temp):
+    """Conductivity compensated to 20 degC as computed by the Idronaut probe (Ambühl formula, Idronaut manual 1.16.3):
+    Cond20 = Cond * (a - b*T + c*T^2 - d*T^3). Reproduces the Cond20 output of deployments 2-4 within the output rounding;
+    used for deployment 1, which has no Cond20 output."""
+    return cond * (1.721183 - 0.05413696 * temp + 0.0011484224 * temp ** 2 - 0.00001226563 * temp ** 3)
+
+
+# Salinity [g/kg] per conductivity at 20 degC [mS/cm], according to Wüest et al. (1996) with only calcium carbonates
+# (0.90e-3 g/kg per uS/cm, as for Lake Ägeri)
+COND20_TO_SAL = 0.90
+
 class Idronaut(GenericInstrument):
     def __init__(self, *args, **kwargs):
         super(Idronaut, self).__init__(*args, **kwargs)
@@ -42,7 +54,8 @@ class Idronaut(GenericInstrument):
             'Temp': {'var_name': 'Temp', 'dim': ('time',), 'unit': 'degC', 'long_name': 'temperature'},
             'Cond': {'var_name': 'Cond', 'dim': ('time',), 'unit': 'mS/cm', 'long_name': 'conductivity'},
             'Cond20': {'var_name': 'Cond20', 'dim': ('time',), 'unit': 'mS/cm', 'long_name': 'conductivity at 20deg'},
-            'Sal': {'var_name': 'Sal', 'dim': ('time',), 'unit': 'ppt', 'long_name': 'salinity'},
+            'Sal': {'var_name': 'Sal', 'dim': ('time',), 'unit': 'g/kg', 'long_name': 'salinity (computed from Cond20)'},
+            'Dens': {'var_name': 'Dens', 'dim': ('time',), 'unit': 'kg/m3', 'long_name': 'density'},
             'O2pc': {'var_name': 'O2pc', 'dim': ('time',), 'unit': '%', 'long_name': 'oxygen saturation'},
             'O2ppm': {'var_name': 'O2ppm', 'dim': ('time',), 'unit': 'ppm', 'long_name': 'oxygen concentration'},
             'OPTO%': {'var_name': 'OPTO%', 'dim': ('time',), 'unit': '%', 'long_name': 'oxygen saturation'},
@@ -70,7 +83,8 @@ class Idronaut(GenericInstrument):
             'Temp': {'var_name': 'Temp', 'dim': ('depth', 'time',), 'unit': 'degC', 'long_name': 'temperature'},
             'Cond': {'var_name': 'Cond', 'dim': ('depth', 'time',), 'unit': 'mS/cm', 'long_name': 'conductivity'},
             'Cond20': {'var_name': 'Cond20', 'dim': ('depth', 'time',), 'unit': 'mS/cm', 'long_name': 'conductivity at 20deg'},
-            'Sal': {'var_name': 'Sal', 'dim': ('depth', 'time',), 'unit': 'ppt', 'long_name': 'salinity'},
+            'Sal': {'var_name': 'Sal', 'dim': ('depth', 'time',), 'unit': 'g/kg', 'long_name': 'salinity (computed from Cond20)'},
+            'Dens': {'var_name': 'Dens', 'dim': ('depth', 'time',), 'unit': 'kg/m3', 'long_name': 'density'},
             'OPTO%': {'var_name': 'OPTO%', 'dim': ('depth', 'time',), 'unit': '%', 'long_name': 'oxygen saturation'},
             'OPTOppm': {'var_name': 'OPTOppm', 'dim': ('depth', 'time',), 'unit': 'ppm', 'long_name': 'oxygen concentration'},
             'pH': {'var_name': 'pH', 'dim': ('depth', 'time',), 'unit': '', 'long_name': 'pH'},
@@ -84,6 +98,16 @@ class Idronaut(GenericInstrument):
             'PhycoCy': {'var_name': 'PhycoCy', 'dim': ('depth', 'time',), 'unit': '', 'long_name': 'phycocyanin'}
         }
         self.depths = depths = np.concatenate((np.arange(1.4, 30.01, 0.2),np.arange(30.5, 90.01, 0.5)))
+
+    def compute_salinity_density(self, keep_masked=False):
+        """Salinity from the conductivity at 20 degC (the salinity output of the probe is never used) and density
+        according to Chen & Millero (1986). With keep_masked=True (after mask_data), values of Sal that were masked
+        (flag on Sal itself) stay NaN, and masked Cond20 or Temp values are propagated to Sal and Dens."""
+        sal = COND20_TO_SAL * np.asarray(self.data['Cond20'], dtype=float)
+        if keep_masked:
+            sal[np.isnan(np.asarray(self.data['Sal'], dtype=float))] = np.nan
+        self.data['Sal'] = sal
+        self.data['Dens'] = pylake.water_density(np.asarray(self.data['Temp'], dtype=float), sal)
 
     def compute_physical_quantities(self, bathymetry_file="notes/bathymetry.csv"):
 
@@ -129,7 +153,8 @@ class IdronautD1(Idronaut):
             if len(df) < 10:
                 self.log.info("File too short, skipping.".format(file), 2)
                 return False
-            df.columns = ['Press', 'Temp', 'Cond', 'Sal', 'O2%', 'O2ppm', 'pH', 'eH', 'PAR', 'OPTO%', 'OPTOppm', 'Chl', 'PhycoEr', 'PhycoCy', 'ACQ.', 'DATE', '&', 'TIME']
+            # The salinity output of the probe ("SalProbe") is not used, see compute_salinity_density
+            df.columns = ['Press', 'Temp', 'Cond', 'SalProbe', 'O2%', 'O2ppm', 'pH', 'eH', 'PAR', 'OPTO%', 'OPTOppm', 'Chl', 'PhycoEr', 'PhycoCy', 'ACQ.', 'DATE', '&', 'TIME']
             df['time'] = parse_time(df["ACQ."] + " " + df["DATE"])
             df['depth'] = df['Press']/0.981
             df = df.sort_values(by=['time'], kind="stable")
@@ -137,6 +162,8 @@ class IdronautD1(Idronaut):
             if duplicates.any():
                 self.log.warning("Dropping {} rows with duplicate timestamps.".format(int(duplicates.sum())), indent=2)
                 df = df[~duplicates]
+            # No Cond20 output in this deployment: compute it with the temperature compensation of the probe
+            df["Cond20"] = cond20_ambuehl(df["Cond"], df["Temp"])
             empty = np.empty((len(df)))
             empty[:] = np.nan
             for variable in self.variables:

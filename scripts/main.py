@@ -56,10 +56,12 @@ def main(server=False, logs=False):
             continue
 
         if sensor.read_data(file):
+            sensor.compute_salinity_density()
             sensor.quality_assurance(file_path=os.path.join(repo, "notes", "quality_assurance.json"))
             sensor.apply_events(os.path.join(repo, "notes", "events.csv"), profile=True)
             edited_files.extend(sensor.export(directories["Level1"], "L1_LexploreIdronaut_" + deployment))
             sensor.mask_data()
+            sensor.compute_salinity_density(keep_masked=True)  # masked Cond20/Temp values are also removed from Sal and Dens
             sensor.profile_to_timeseries_grid(depth_label="depth")
             sensor.mask_grid_events()
             sensor.compute_physical_quantities(bathymetry_file=os.path.join(repo, "notes", "bathymetry.csv"))

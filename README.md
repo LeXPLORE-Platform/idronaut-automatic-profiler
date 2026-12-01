@@ -106,6 +106,27 @@ The data can be found in the folder `data`. The data is structured as follows:
 - **Level 1**: Data is converted to NetCDF and quality assurance is applied. Quality flag "1" indicates that the data point didn't pass the quality checks and further investigation is needed, quality flag "0" indicates that the data has passed the quality assurance check. Do not forget to apply the quality check mask when analysing the data.
 - **Level 2**: Profiles are resampled to a fix grid and combined to form a 2D grid of depth and time.
 
+### Conductivity, salinity and density
+
+- `Cond`: conductivity at the in-situ temperature, as measured by the probe (mS/cm).
+- `Cond20`: conductivity compensated to 20 °C (mS/cm). Deployments 2-4 (from January 2023): output of the probe.
+  Deployment 1 (June 2020 - March 2023): the probe has no `Cond20` output, so it is computed from `Cond` and `Temp`
+  with the same formula as the probe (Ambühl formula, Idronaut manual 1.16.3):
+  `Cond20 = Cond * (1.721183 - 0.05413696 * T + 0.0011484224 * T^2 - 0.00001226563 * T^3)`.
+  Both are therefore consistent (the formula reproduces the probe output of deployments 2-4 within the output rounding).
+- `Sal`: salinity (g/kg), always computed from `Cond20`, never taken from the probe (deployment 1 also wrote its own
+  salinity, which is not used): `Sal = 0.90e-3 * Cond20` with `Cond20` in µS/cm (Wüest et al., 1996, assuming only
+  calcium carbonates, as for Lake Ägeri). This gives about 0.25 g/kg in Lake Geneva. Because of the considerable
+  calcium sulphate content of Lake Geneva (from the Rhône), the dissolved solids per conductivity are somewhat lower
+  (about 0.85e-3 with typical major ion concentrations), so the salinity is probably overestimated by about 5 %
+  (~0.01 g/kg). The effect on density is ~0.01 kg/m3 and negligible for stability, mixing and thermocline depth; the
+  factor of Lake Ägeri is kept for consistency.
+- `Dens`: density (kg/m3) from `Temp` and `Sal` (Chen & Millero, 1986, `pylake.water_density`).
+
+`Sal` and `Dens` are computed in Level 1 and again in Level 2 after masking: flags on `Cond20` or `Temp` (QA or events)
+also remove `Sal` and `Dens` in Level 2, and flags on `Sal` itself are kept. Note that a flag on `Cond` does not remove
+`Cond20` (flag both).
+
 ## Quality assurance
 
 Quality checks include but are not limited to range validation, data type checking and flagging missing data.
