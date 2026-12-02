@@ -231,3 +231,4 @@ start;stop;parameter;depth;comments
 20251212 08:16:00;20260115 09:49:00;OPTO%;46.013-51.356;Profiles have unrealistic value 2600 %
 20251212 08:16:00;20260115 09:49:00;OPTO%;-1 -100;Profiles have unrealistic value 2600 %
 20240804 04:16:47;20240904 12:06:00;OPTO%;1.4-90;Unrealistic values
+20231122 04:37:16;20231122 04:37:16;pH;-1.144-83.959;Profile has an offset
