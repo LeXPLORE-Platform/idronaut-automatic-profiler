@@ -233,3 +233,4 @@ start;stop;parameter;depth;comments
 20240804 04:16:47;20240904 12:06:00;OPTO%;1.4-90;Unrealistic values
 20231122 04:37:16;20231122 04:37:16;pH;-1.144-83.959;Profile has an offset
 20260416 02:17:43;20260416 02:17:43;Turb;39.5-40;peak turibidity
+20260415 04:43:16;20260415 04:43:16;Turb;14-65;shallow values look good but deeper ones are all over the place
