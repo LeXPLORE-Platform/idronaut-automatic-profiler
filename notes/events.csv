@@ -261,3 +261,4 @@ start;stop;parameter;depth;comments
 20251205 06:42:47;20251205 06:42:47;Turb;87-87.2;spike
 20220904 14:19:49;20220904 14:19:49;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.255-23.897;Profile until 20 m
 20220904 08:32:47;20220904 08:32:47;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.617-23.883;profile until 20 m
+20251203 00:07:08;20251203 00:07:08;Turb;0-65;spike
