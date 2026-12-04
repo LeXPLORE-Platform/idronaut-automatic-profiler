@@ -1,1 +1,286 @@
 start;stop;parameter;depth;comments
+20221215 11:53:00;20221215 13:53:00;OPTOppm;0-100;incoherent dissolved oxygen profile
+20260415 22:03:35;20260415 22:03:35;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;0-16.209;The whole profiles looks wrong
+20260416 02:09:29;20260416 02:09:29;Chl,Turb,PhycoEr,PhycoCy;33.725-35.358;zero value
+20230101 04:53:15;20230101 04:53:15;Cond,Cond20;40.169-44.036;high peak
+20230101 08:53:15;20230101 08:53:15;Cond,Cond20;29.093-31.25;High peak
+20230106 06:53:19;20230106 06:53:19;Cond,Cond20;34.652-39.149;high peak
+20230106 12:53:19;20230106 12:53:19;Cond,Cond20;0.619-67.138;strange profile
+20230106 16:53:16;20230106 16:53:16;Cond,Cond20;2.296-5.623;high peak
+20230106 20:53:16;20230106 20:53:16;Cond,Cond20;-0.819-67.138;entire profile looks strange
+20230107 04:53:17;20230107 04:53:17;Cond,Cond20;30.476-32.996;high peak
+20230107 18:53:15;20230107 18:53:15;Cond,Cond20;23.353-26.857;high peaks
+20230108 20:52:53;20230108 20:52:53;Cond,Cond20;0.608-67.195;entire profile looks strange
+20230112 18:53:16;20230112 18:53:16;Cond,Cond20;13.861-16.65;high peak
+20230115 18:52:43;20230115 18:52:43;Cond,Cond20;-1.38-67.162;all profile looks strange
+20230119 00:47:14;20230119 00:47:14;Cond,Cond20;10.794-13.044;high peak
+20230118 06:53:24;20230118 06:53:24;Cond,Cond20;22.272-23.44;high peak
+20230117 02:53:19;20230117 02:53:19;Cond,Cond20;12.741-14.898;high peak
+20230118 02:53:11;20230118 02:53:11;Cond,Cond20;33.659-46.796;high peaks
+20230130 13:44:15;20230130 13:44:15;Temp;-1.163-67.145;strange profile
+20230131 01:44:14;20230131 01:44:14;Temp;0.318-67.141;incoherent temperature profile compare to before and after
+20230131 17:44:15;20230131 17:44:15;Temp;-0.501-10.379;Incoherent profile
+20230131 21:44:16;20230131 21:44:16;Temp;0.107-66.22;Incoherent profile
+20230201 23:44:16;20230201 23:44:16;Temp;-1.332-9.102;strange low values at surface
+20230202 01:44:14;20230202 01:44:14;Temp;0.187-6.844;strange peak at surface
+20230209 05:55:39;20230315 05:55:39;Cond,Cond20,Sal;0.288-100.929;entire profile is strange
+20230420 21:55:32;20230420 21:55:32;Cond,Cond20,Sal;-3.019-93.027;Entire profile is strange
+20230421 01:55:25;20230421 01:55:25;Cond,Cond20,Sal;-1.448-95.172;Entire profile is strange
+20200707 21:07:35;20200707 21:07:35;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.426-23.258;Too short profile, only until 20 m
+20230428 03:56:11;20230428 03:56:11;Cond,Cond20,Sal;64.542-87.939;unusual peaks at bottom
+20230429 21:56:35;20230429 21:56:35;Cond,Cond20,Sal;74.382-77.365;unusual peak
+20230506 03:56:38;20230506 03:56:38;Cond,Cond20,Sal;34.571-53.319;Unusal peaks
+20230506 19:56:08;20230506 19:56:08;Cond,Cond20,Sal;85.123-88.225;Unusual peak at bottom
+20230514 07:56:33;20230514 07:56:33;Temp;3.443-5.471;unusual low value
+20230514 19:56:31;20230514 19:56:31;Cond,Cond20,Sal;37.266-95.179;Unusual peaks at bottom
+20230523 16:50:37;20230523 16:50:37;Cond,Cond20,Sal;59.333-76.079;Unusual low values at bottom
+20230612 20:50:53;20230612 20:50:53;Cond,Cond20,Sal;0.095-78.357;Unusua peaks in the middle profile
+20230614 22:50:30;20230614 22:50:30;Cond,Cond20,Sal;-0.333-78.418;Entire profile looks strange
+20230615 00:50:52;20230615 00:50:52;Cond,Cond20,Sal;-1.527-78.353;Entire profile looks strange
+20230615 14:50:50;20230615 14:50:50;Cond,Cond20,Sal;-1.831-78.354;strange profile
+20230615 20:50:37;20230615 20:50:37;Cond,Cond20,Sal;1.075-78.357;Entire profile looks wrong
+20230615 22:50:38;20230615 22:50:38;Cond,Cond20,Sal;-0.698-78.358;Entire profile looks wrong
+20230616 00:50:54;20230616 00:50:54;Cond,Cond20,Sal;-0.133-77.933;Entire profile looks wrong
+20230616 02:50:36;20230616 02:50:36;Cond,Cond20,Sal;70.008-72.064;unusal peak
+20230616 04:50:47;20230616 04:50:47;Cond,Cond20,Sal;-0.09-81.097;Entire profiles looks strange
+20230616 12:50:44;20230616 12:50:44;Cond,Cond20,Sal;0.647-3.68;unusual high peak
+20230616 14:50:50;20230616 14:50:50;Cond,Cond20,Sal;-1.635-78.354;Profile values seem off compared to previous and next profile
+20230618 00:50:47;20230618 00:50:47;Cond,Cond20,Sal;-0.1-78.357;Entire profile looks messy
+20230618 06:50:49;20230618 06:50:49;Cond,Cond20,Sal;0-90;unusual high value
+20230618 14:50:32;20230618 14:50:32;Cond,Cond20,Sal;63.84-68.344;unusual high peaks
+20230618 18:50:49;20230618 18:50:49;Cond,Cond20,Sal;48.483-78.352;Jump at the bottom of profile
+20230618 20:50:35;20230618 20:50:35;Cond,Cond20,Sal;-2.646-78.357;Entire profile is strange
+20230619 00:50:40;20230619 00:50:40;Cond,Cond20,Sal;38.479-39.752;unusual high peak
+20230619 14:50:50;20230619 14:50:50;Cond,Cond20,Sal;-3.582-78.353;Entire profile looks strange
+20230619 16:50:36;20230619 16:50:36;Cond,Cond20,Sal;58.056-78.36;jump at the bottom
+20230620 02:50:45;20230620 02:50:45;Cond,Cond20,Sal;0.343-7.779;Too high value at the surface
+20230620 18:50:49;20230620 18:50:49;Cond,Cond20,Sal;-0.039-78.418;Profile has incoherences in many place
+20230629 18:50:45;20230629 18:50:45;Cond,Cond20,Sal;0.333-78.364;Many unusual features in the profile
+20230702 06:50:53;20230702 06:50:53;Cond,Cond20,Sal;-0.188-10.779;unusal values compared to before and after
+20230702 08:50:53;20230702 08:50:53;Cond,Cond20,Sal;-1.482-78.358;Entire profile is strange
+20230702 10:50:46;20230702 10:50:46;Cond,Cond20,Sal;60.996-78.359;unusual peak at bottom
+20230702 12:50:50;20230702 12:50:50;Cond,Cond20,Sal;22.225-25.456;unusual peak
+20230702 14:50:53;20230702 14:50:53;Cond,Cond20,Sal;-1.244-78.354;strange profile
+20230703 02:36:01;20230703 02:36:01;Cond,Cond20,Sal;46.705-49.915;unusal low values
+20230703 04:36:01;20230703 04:36:01;Cond,Cond20,Sal;1.504-12.924;Usual profle near surface
+20230703 08:35:59;20230703 08:35:59;Cond,Cond20,Sal;1.851-3.928;unusal peak
+20230703 22:35:59;20230703 22:35:59;Cond,Cond20,Sal;-1.422-78.356;Entire profile looks strange
+20230704 00:35:59;20230704 00:35:59;Cond,Cond20,Sal;-1.15-78.357;Incoherent profile
+20230705 02:36:00;20230705 02:36:00;Cond,Cond20,Sal;-0.573-11.414;Unusal peak in the surface
+20231010 06:55:58;20231010 06:55:58;Cond,Cond20,Sal;60.186-75.98;Unusal peaks
+20231204 16:52:34;20231204 16:52:34;Cond,Cond20,Sal;25.53-49.165;strange peak in mid-profile
+20230705 16:36:00;20230705 16:36:00;Cond,Cond20,Sal;48.506-74.65;Unusual jump at the bottom
+20230705 18:35:57;20230705 18:35:57;Cond,Cond20,Sal;47.576-73.527;Jump at the bottom
+20230705 20:36:00;20230705 20:36:00;Cond,Cond20,Sal;-2.366-78.356;Entire profile look strange
+20230706 08:36:00;20230706 08:36:00;Cond,Cond20,Sal;0-10;Entire profile looks strange
+20230706 10:35:58;20230706 10:35:58;Cond,Cond20,Sal;-0.269-78.354;Entire profile is stange
+20230804 16:38:47;20230804 16:38:47;Cond,Cond20,Sal;62.377-64.937;unusal peak
+20230804 16:38:47;20230804 16:38:47;Cond,Cond20,Sal;83.951-93.336;Strange peak at the bottom
+20230808 12:38:35;20230808 12:38:35;Cond,Cond20,Sal;0-99;unusual peak
+20230816 02:38:17;20230816 02:38:17;Cond,Cond20,Sal;27-100.808;entire profile look strange
+20230821 16:38:40;20230821 16:38:40;Cond,Cond20,Sal;-4.72-100.92;Entire profile looks strange
+20230821 18:38:31;20230821 18:38:31;Cond,Cond20,Sal;58-66;unusual peaks
+20230826 18:32:40;20230826 18:32:40;Cond,Cond20,Sal;5.985-99.713;strange profile, much lower values that before and after
+20230903 16:38:27;20230903 16:38:27;Cond,Cond20,Sal;-1.591-100.79;Entire profile is unusual
+20230910 18:37:55;20230910 18:37:55;Cond,Cond20,Sal;54.195-70.891;unusual peaks
+20230919 20:45:21;20230919 20:45:21;Cond,Cond20,Sal;35.785-97.125;strange profile
+20230929 22:37:30;20230929 22:37:30;Cond,Cond20,Sal;83.326-98.187;anomalies at bottom
+20231010 04:56:27;20231010 04:56:27;Cond,Cond20;44.114-53.342;unusual peak
+20231013 02:56:27;20231013 02:56:27;Cond,Cond20,Sal;58.154-100.78;Unusual peak in bottom profile
+20231106 08:24:50;20231106 08:24:50;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.256-21.287;profile only to 20 m
+20240707 22:37:49;20240707 22:37:49;Cond,Cond20,Sal;-1.197-100.788;strange entire profile
+20240704 16:38:11;20240704 16:38:11;Cond,Cond20,Sal;19.901-32.096;strange peak
+20240704 14:37:22;20240704 14:37:22;Cond,Cond20,Sal;-1.45-100.878;Entire profile is strane
+20240704 08:38:05;20240704 08:38:05;Cond,Cond20,Sal;-1.908-100.786;Entire profile is strange
+20240611 14:37:54;20240611 14:37:54;Cond,Cond20,Sal;-1.288-97.339;Entire profile is strange
+20240611 16:38:05;20240611 16:38:05;Cond,Cond20,Sal;-2.134-100.885;Entire profile unusual
+20240611 12:37:31;20240611 12:37:31;Cond,Cond20,Sal;61.994-95.021;bottom of profile strange
+20240611 10:38:01;20240611 10:38:01;Cond,Cond20,Sal;76.01-81.738;unusual peak
+20240611 02:37:42;20240611 02:37:42;Cond,Cond20,Sal;-4.834-100.786;Profiles looks strange
+20240611 06:38:17;20240611 06:38:17;Cond,Cond20,Sal;67.487-98.919;Bottom profile looks strange
+20240611 04:37:46;20240611 04:37:46;Cond,Cond20,Sal;-4.956-100.786;Entire profile looks strange
+20241224 18:39:02;20241224 18:39:02;Temp;0.805-2.416;Anomaly at the surface
+20241227 00:56:46;20241227 00:56:46;Cond,Cond20,Sal;77.715-80.538;huge unusual  peak
+20241018 06:57:01;20241018 06:57:01;Cond,Cond20,Sal;53.651-76.03;unusual peaks
+20240908 12:56:32;20240908 12:56:32;Cond,Cond20,Sal;46.52-95.946;unusual shift in bottom profile
+20240908 08:56:16;20240908 08:56:16;Cond,Cond20,Sal;28.697-94.114;lots of unusual fluctuations
+20240908 06:55:36;20240908 06:55:36;Cond,Cond20,Sal;59.368-95.417;shift in bottom profile
+20240725 06:55:59;20240725 06:55:59;Cond,Cond20,Sal;-2.502-99.734;Entire profile looks strange, spikes
+20240725 08:56:29;20240725 08:56:29;Cond,Cond20,Sal;51.961-96.196;strange shift in bottom
+20240610 22:57:16;20240610 22:57:16;Cond,Cond20,Sal;-0.919-100.788;strange proflie
+20240610 20:57:02;20240610 20:57:02;Cond,Cond20,Sal;25.402-27.513;huge peak
+20240610 20:57:02;20240610 20:57:02;Cond,Cond20,Sal;42.556-48.098;Huge peak
+20240610 18:56:37;20240610 18:56:37;Cond,Cond20,Sal;-3.5-100.86;Entire profile looks strange
+20240610 14:56:54;20240610 14:56:54;Cond,Cond20,Sal;-5.536-100.877;Strange profile
+20240609 02:57:22;20240609 02:57:22;Cond,Cond20,Sal;44.812-81.945;huge peaks in this section
+20240607 16:56:43;20240607 16:56:43;Cond,Cond20,Sal;33.745-36.384;huge peak
+20240607 16:56:43;20240607 16:56:43;Cond,Cond20,Sal;62.379-83.36;peaks
+20240607 08:56:55;20240607 08:56:55;Cond,Cond20,Sal;68.951-100.745;strange part of profile
+20240607 10:56:07;20240607 10:56:07;Cond,Cond20,Sal;85.31-93.093;low values
+20240607 06:56:45;20240607 06:56:45;Cond,Cond20,Sal;0-10;strange part of profile
+20240607 00:57:00;20240607 00:57:00;Cond,Cond20,Sal;50.313-55.066;high peak
+20240606 12:56:38;20240606 12:56:38;Cond,Cond20,Sal;10.492-100;strange part of profile
+20240606 10:56:55;20240606 10:56:55;Cond,Cond20,Sal;22.251-98.238;strange part of  profile
+20240606 04:56:52;20240606 04:56:52;Cond,Cond20,Sal;-1.2-100.777;Profile is messy
+20240606 02:57:11;20240606 02:57:11;Cond,Cond20,Sal;33-52;profile is messy
+20240606 00:56:05;20240606 00:56:05;Cond,Cond20,Sal;-1.068-100.777;Entire profile looks messy
+20240605 20:56:52;20240605 20:56:52;Cond,Cond20,Sal;-3.068-100.779;Profile look messy
+20240605 18:56:23;20240605 18:56:23;Cond,Cond20,Sal;-0.409-100.777;Entire profile is messy
+20240605 02:56:35;20240605 02:56:35;Cond,Cond20,Sal;-3.859-100.779;entire profile looks wrong
+20240605 04:56:36;20240605 04:56:36;Cond,Cond20,Sal;-2.382-100.789;entire profile wrong
+20240605 00:57:20;20240605 00:57:20;Cond,Cond20,Sal;-5.443-100.79;entire profile looks wrong
+20240604 22:56:30;20240604 22:56:30;Cond,Cond20,Sal;21.071-43.1;unusal peaks
+20240601 12:57:24;20240601 12:57:24;Cond,Cond20,Sal;58.254-61.026;unusal peak
+20240601 10:57:14;20240601 10:57:14;Cond,Cond20,Sal;-2.044-100.782;entire profile looks wrong
+20240601 06:57:24;20240601 06:57:24;Cond,Cond20,Sal;64.322-93.094;unusual peaks at bottom
+20240529 16:56:56;20240529 16:56:56;Cond,Cond20,Sal;72.124-96.653;unusual profile at the bottom
+20240529 12:56:56;20240529 12:56:56;Cond,Cond20,Sal;59.977-73.698;unusal peak
+20240529 10:56:58;20240529 10:56:58;Cond,Cond20,Sal;48.093-92.962;strange profile
+20240529 06:57:02;20240529 06:57:02;Cond,Cond20,Sal;-2.034-100.781;strange profile
+20240528 18:57:10;20240528 18:57:10;Cond,Cond20,Sal;47.545-94.414;Strange profile at the bottom
+20240528 16:57:06;20240528 16:57:06;Cond,Cond20,Sal;51.519-92.038;strange profile at the bottom
+20240528 00:57:12;20240528 00:57:12;Cond,Cond20,Sal;18.394-24.202;Strange peak
+20240528 02:57:02;20240528 02:57:02;Cond,Cond20,Sal;-2.298-100.781;Entire profile look strange
+20240527 20:57:15;20240527 20:57:15;Cond,Cond20,Sal;27-98.379;strange structure in the bottom
+20240527 08:56:22;20240527 08:56:22;Cond,Cond20,Sal;9.19-40.324;strange peaks in this section
+20240526 04:56:59;20240526 04:56:59;Cond,Cond20,Sal;9.663-20.091;strange signal in this section
+20240526 06:56:04;20240526 06:56:04;Cond,Cond20,Sal;41.885-80.027;Peaks in this sections
+20240526 08:57:09;20240526 08:57:09;Cond,Cond20,Sal;-0.277-100.777;entire profile strange
+20240520 08:57:12;20240520 08:57:12;Cond,Cond20,Sal;1.742-102.525;whole profile seems strange
+20240520 02:57:02;20240520 02:57:02;Cond,Cond20,Sal;42.017-44.128;Huge peak
+20240409 10:56:56;20240409 10:56:56;Cond,Cond20,Sal;15.948-18.194;huge peak
+20240405 22:57:18;20240405 22:57:18;Cond,Cond20,Sal;14.952-50.987;Many unusual peaks
+20240405 20:57:19;20240405 20:57:19;Cond,Cond20,Sal;39.903-77.527;Many unusual peaks in this section
+20240404 18:57:16;20240404 18:57:16;Cond,Cond20,Sal;71.594-73.177;Huge peak
+20240404 18:57:16;20240404 18:57:16;Cond,Cond20,Sal;51.019-53.129;Huge peak
+20240327 14:57:12;20240327 14:57:12;Cond,Cond20,Sal;-4.287-99.295;whole profile looks strange
+20240317 22:57:04;20240317 22:57:04;Cond,Cond20,Sal;52.465-54.048;Huge peak
+20240315 12:56:46;20240315 12:56:46;Cond,Cond20,Sal;43.094-47.58;huge peaks
+20240302 02:57:15;20240302 02:57:15;Cond,Cond20,Sal;82.67-84.517;huge peak
+20240221 08:44:00;20240221 08:44:00;Cond,Cond20,Sal;14.663-15.86;Huge peak
+20240217 06:44:10;20240217 06:44:10;Cond,Cond20,Sal;46.831-53.938;huge peaks
+20240118 08:45:39;20240118 08:45:39;Cond,Cond20,Sal;-1.129-61.542;Strange profile
+20240112 16:25:34;20240112 16:25:34;Cond,Cond20,Sal;0.774-61.54;Entire profile looks strange
+20240110 12:53:30;20240110 12:53:30;Cond,Cond20,Sal;-1.501-83.965;Entire profile is strange
+20240205 20:46:01;20240205 20:46:01;Cond,Cond20,Sal;21.095-22.453;high peak
+20240206 16:45:43;20240206 16:45:43;Cond,Cond20,Sal;55.206-56.643;high peak at bottom
+20240206 22:45:55;20240206 22:45:55;Cond,Cond20,Sal;26.613-28.13;minimum
+20240206 20:45:48;20240206 20:45:48;Cond,Cond20,Sal;29.987-39.408;Huge peaks
+20240110 12:53:30;20240110 12:53:30;Cond,Cond20,Sal;1.131-83.965;Strange profile
+20240112 16:25:34;20240112 16:25:34;Cond,Cond20,Sal;-1.144-59.521;Strange profile
+20241214 06:57:08;20241214 06:57:08;Cond,Cond20,Sal;22.303-33.135;huge peaks
+20240908 20:56:46;20240908 20:56:46;Cond,Cond20,Sal;13.262-50.077;strange signal
+20240908 18:55:50;20240908 18:55:50;Cond,Cond20,Sal;64.07-95.732;strange signal at the bottom
+20240908 16:56:00;20240908 16:56:00;Cond,Cond20,Sal;0-100.778;Entire profile looks wrong
+20240726 18:56:01;20240726 18:56:01;Cond,Cond20,Sal;45.388-97.916;Extreme peaks at the bottom
+20240203 22:45:53;20240203 22:45:53;Cond,Cond20,Sal;30.706-61.557;huge peaks at bottom
+20240228 00:46:04;20240228 00:46:04;Cond,Cond20,Sal;0.117-59.836;Entire profile is strange
+20240227 20:45:35;20240227 20:45:35;Cond,Cond20,Sal;-4.012-56.882;Entire profile looks stranges
+20240227 18:45:53;20240227 18:45:53;Cond;35.725-58.479;outlier at the bottom
+20240228 00:46:04;20240228 00:46:04;Cond,Cond20,Sal;-4.093-60.076;Entire profile looks strange
+20240513 00:57:01;20240513 00:57:01;Cond,Cond20,Sal;-1.617-95.203;Strange profile
+20240512 22:57:18;20240512 22:57:18;Cond,Cond20,Sal;-3.738-99.953;strange profile
+20240513 04:57:14;20240513 04:57:14;Cond;56.938-92;strange signal
+20240513 08:57:14;20240513 08:57:14;Cond,Cond20,Sal;-0.999-100.783;All profile looks strange
+20240513 10:57:20;20240513 10:57:20;Cond;82.401-89.53;extreme peaks
+20240513 12:56:59;20240513 12:56:59;Cond,Cond20,Sal;-7.751-100.104;All profile looks strange
+20240513 10:57:20;20240513 10:57:20;Cond,Cond20,Sal;62-89.794;extreme peaks
+20240513 14:57:02;20240513 14:57:02;Cond;59.625-96.84;strange profile
+20240514 02:57:05;20240514 02:57:05;Cond;20.347-23.12;extreme peak
+20240514 06:57:23;20240514 06:57:23;Cond,Cond20,Sal;56.547-97.315;strange profile at the bottom
+20240514 08:56:27;20240514 08:56:27;Cond,Cond20,Sal;73.958-100.783;strange profile at the bottom
+20240514 10:55:57;20240514 10:55:57;Cond,Cond20,Sal;51.133-99.955;strange profile at the bottom
+20240514 12:57:15;20240514 12:57:15;Cond,Cond20,Sal;-1.638-100.781;Entire profile looks strange
+20240514 14:56:58;20240514 14:56:58;Cond,Cond20,Sal;-2.451-100.783;Entire profile looks strange
+20240514 16:57:09;20240514 16:57:09;Cond,Cond20,Sal;67.39-94.983;too high value at the bottom
+20240514 04:56:57;20240514 04:56:57;Cond,Cond20,Sal;71.585-74.887;Huge peaks
+20240514 04:56:57;20240514 04:56:57;Cond,Cond20,Sal;81.492-84.794;too high value
+20240514 00:57:21;20240514 00:57:21;Cond,Cond20,Sal;-2.229-100.787;Entire profile has too high values
+20240513 22:57:15;20240513 22:57:15;Cond,Cond20,Sal;58.379-94.942;Outlier in the lower part of the profile
+20240513 14:57:02;20240513 14:57:02;Cond,Cond20,Sal;60.285-72.426;High values at depht
+20240410 12:57:16;20240410 12:57:16;Cond,Cond20,Sal;-2.387-98.632;Entire profile has too high values
+20250203 14:36:31;20250203 14:36:31;Cond,Cond20,Sal;42.141-43.112;Extreme value
+20250214 02:35:08;20250214 02:35:08;Cond,Cond20,Sal;28.752-30.498;extreme high value
+20250216 14:36:06;20250216 14:36:06;Cond,Cond20,Sal;32.929-35.258;Extreme low values
+20250216 22:35:40;20250216 22:35:40;Cond,Cond20,Sal;29.074-30.625;extreme value
+20250217 08:51:47;20250217 08:51:47;Cond,Cond20,Sal;24.161-28.147;Extreme values
+20250217 08:51:47;20250217 08:51:47;Cond,Cond20,Sal;34.995-36.63;Extreme values
+20250220 18:36:35;20250220 18:36:35;Cond,Cond20,Sal;15.556-16.817;Extreme value
+20250221 14:36:47;20250221 14:36:47;Cond,Cond20,Sal;1.11-2.274;Extreme value
+20250222 04:36:26;20250222 04:36:26;Cond,Cond20,Sal;62.126-63.485;Extreme value
+20250227 12:16:02;20250227 12:16:02;Cond,Cond20,Sal;34.368-35.339;extreme value
+20250301 02:28:44;20250301 02:28:44;Cond,Cond20,Sal;62.323-69.988;Outliers at depht
+20250609 20:30:47;20250609 20:30:47;Cond,Cond20,Sal;62.908-64.654;Very high conductivity in two points
+20260224 04:32:58;20260224 04:32:58;Cond,Cond20,Sal;31.005-52.345;Many outlier in the middle of the profile
+20260223 00:33:00;20260223 00:33:00;Cond,Cond20,Sal;79.778-82.583;Extreme conductivity in one pint
+20260205 14:32:35;20260205 14:32:35;Cond,Cond20,Sal;-2.841-97.47;Entire profile is wrong
+20260205 12:32:57;20260205 12:32:57;Cond,Cond20,Sal;-7.657-100.104;Whole profile is wrong
+20260405 08:23:15;20260405 08:23:15;pH;-1.596-61.54;The entire profile looks wrong compared to previous and next profiles
+20260416 02:09:29;20260416 02:09:29;pH;-2.668-42.561;The whole profile looks wrong
+20260415 16:14:08;20260415 16:14:08;pH,Turb;0-59.841;Most profiles looks wrong
+20221124 13:40:47;20221202 13:40:47;OPTO%;0-100;incoherent profile for oxygen saturation
+20200101 14:09:47;20221231 14:09:47;PAR;0-100;incoherent PAR attenuation
+20200719 22:11:00;20200720 22:11:00;Chl;0-100;outliers
+20220621 14:56:04;20220803 22:23:36;Chl;1.627-61.927;The Trilux was not working and data should be NaN instead of 0
+20250614 16:08:46;20250614 19:21:52;Cond;1.412-90;Values are too high
+20250620 03:18:00;20250620 08:36:06;Cond,Cond20,Sal;1.412-109;Strange profile
+20260414 07:31:38;20260414 15:15:11;pH;;pH values seem off
+20260101 03:01:15;20260424 02:01:15;Turb;0-100;profiles with many spikes and too dump compared to CTD turbidity
+20200704 07:18:50;20200704 07:18:50;Chl;-4.136-4.092;low values
+20200630 08:17:32;20200630 08:17:32;Chl;1.896-5.139;spike
+20251212 08:16:00;20260115 09:49:00;OPTO%;46.013-51.356;Profiles have unrealistic value 2600 %
+20251212 08:16:00;20260115 09:49:00;OPTO%;-1 -100;Profiles have unrealistic value 2600 %
+20240804 04:16:47;20240904 12:06:00;OPTO%;1.4-90;Unrealistic values
+20231122 04:37:16;20231122 04:37:16;pH;-1.144-83.959;Profile has an offset
+20260416 02:17:43;20260416 02:17:43;Turb;39.5-40;peak turibidity
+20260415 04:43:16;20260415 04:43:16;Turb;14-65;shallow values look good but deeper ones are all over the place
+20260414 12:08:35;20260414 12:08:35;Turb;0-65;incorrect profile
+20260414 14:32:07;20260414 14:32:07;Turb;0-65;range is wide
+20260414 16:42:52;20260414 16:42:52;Turb;0-65;wide range
+20260414 14:32:07;20260414 14:32:07;Turb;0-65;wide range
+20260414 12:08:35;20260414 12:08:35;Turb;0-65;wide range
+20260414 06:40:43;20260414 06:40:43;Turb;30.2-30.8;wide peak
+20260413 22:41:49;20260413 22:41:49;Turb;55-55.5;wide peak
+20260413 22:41:49;20260413 22:41:49;Turb;4.3-4.7;wide peak
+20260411 20:44:46;20260411 20:44:46;Turb;22.7-23.0;wide peak
+20260409 22:43:01;20260409 22:43:01;Turb;53.6-53.9;wide peak
+20260409 04:41:53;20260409 04:41:53;Turb;31-31.2;wide peak
+20260409 04:41:53;20260409 04:41:53;Turb;31-31.2;wide peak
+20260408 08:43:28;20260408 08:43:28;Turb;23-23.1;wide peak
+20260407 02:43:12;20260407 02:43:12;Turb;18.4-18.5;peak
+20260405 22:40:46;20260405 22:40:46;Turb;7-7.2;peak
+20260404 00:42:01;20260404 00:42:01;Turb;41.4-41.5;peak
+20260331 12:43:56;20260331 12:43:56;Turb;28.4-28.5;peak
+20260329 22:44:14;20260329 22:44:14;Turb;50.3-50.5;peak
+20260329 18:44:48;20260329 18:44:48;Turb;14.5-14.7;peak
+20260327 14:43:50;20260327 14:43:50;Turb;55.6-55.7;spike
+20260327 00:33:17;20260327 00:33:17;Turb;33.844-34.579;spike
+20260327 06:32:54;20260327 06:32:54;Turb;41.003-41.922;sPIKE
+20260327 20:32:40;20260327 20:32:40;Turb;49.179-50.006;SPIKE
+20260326 20:44:43;20260326 20:44:43;Turb;54.6-54.7;spike
+20251205 06:42:47;20251205 06:42:47;Turb;87-87.2;spike
+20220904 14:19:49;20220904 14:19:49;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.255-23.897;Profile until 20 m
+20220904 08:32:47;20220904 08:32:47;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.617-23.883;profile until 20 m
+20251203 00:07:08;20251203 00:07:08;Turb;0-65;spike
+20251203 06:48:31;20251203 06:48:31;Turb;0-65;huge turbidity at the surface
+20251202 08:50:00;20251202 08:50:00;Turb;44.4-44.6;spike
+20251201 22:17:33;20251201 22:17:33;Turb;0-65;big offset
+20251201 00:48:29;20251201 00:48:29;Turb;10.8-11;spike
+20251130 18:32:00;20251130 18:32:00;Turb;18-18.2;spike
+20251130 16:48:30;20251130 16:48:30;Turb;0-65;big offset compared to next profiles
+20251130 14:26:07;20251130 14:26:07;Turb;0-65;big offset compared to next profiles
+20251130 08:04:13;20251130 08:04:13;Turb;0-65;big offset compared to next profiles
+20251130 04:01:56;20251130 04:01:56;Turb;0-65;big offset compared to next profiles
+20251101 20:48:30;20251101 20:48:30;Turb;1.3-1.5;spike
+20251029 08:48:11;20251029 08:48:11;Turb;49-49.1;spike
+20251029 00:48:38;20251029 00:48:38;Turb;2.2-2.4;spike
+20251028 22:48:42;20251028 22:48:42;Turb;6.5-6.7;spike
+20251028 18:48:16;20251028 18:48:16;Turb;47.9-49.0;spike
+20251026 02:48:23;20251026 02:48:23;Turb;7.5-7.7;spike
+20251026 02:48:23;20251026 02:48:23;Turb;68.3-68.6;spike
+20251024 10:47:50;20251024 10:47:50;Turb;37.6-37.9;spike
+20251023 20:48:06;20251023 20:48:06;Turb;66.8-66.9;spike
+20220713 02:26:31;20220713 02:26:31;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.244-20.578;Profile until 20 m only
+20251021 04:48:17;20251021 04:48:17;Turb;20.2-20.4;spike
+20251018 14:48:20;20251018 14:48:20;Turb;69.2-69.4;spike
+20251018 20:48:24;20251018 20:48:24;Turb;6.4-6.5;spike
