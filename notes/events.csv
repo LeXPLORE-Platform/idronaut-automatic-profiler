@@ -282,3 +282,4 @@ start;stop;parameter;depth;comments
 20251023 20:48:06;20251023 20:48:06;Turb;66.8-66.9;spike
 20220713 02:26:31;20220713 02:26:31;Temp,Cond,Cond20,Sal,OPTO%,OPTOppm,pH,eH,PAR,Chl,Turb,Chl2,PhycoEr,PhycoCy;-0.244-20.578;Profile until 20 m only
 20251021 04:48:17;20251021 04:48:17;Turb;20.2-20.4;spike
+20251018 14:48:20;20251018 14:48:20;Turb;69.2-69.4;spike
